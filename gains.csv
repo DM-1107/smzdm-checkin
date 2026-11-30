@@ -46,3 +46,4 @@ date,site,status,gain,balance,note
 2026-11-28,jlc,ALREADY,0,55.0,当前用户当天已经签到
 2026-11-29,jlc,SUCCESS,2,57.0,status=1 
 2026-11-29,jlc,ALREADY,0,57.0,当前用户当天已经签到
+2026-11-30,jlc,SUCCESS,,57.0,status=1 
