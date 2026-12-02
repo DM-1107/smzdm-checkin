@@ -49,3 +49,4 @@ date,site,status,gain,balance,note
 2026-11-30,jlc,SUCCESS,,57.0,status=1 
 2026-11-30,jlc,ALREADY,0,57.0,当前用户当天已经签到
 2026-12-01,jlc,FAIL,0,57.0,status=None 存在签到未领取，请先领取!
+2026-12-02,jlc,FAIL,0,57.0,status=None 存在签到未领取，请先领取!
