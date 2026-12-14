@@ -71,3 +71,4 @@ date,site,status,gain,balance,note
 2026-12-13,jlc,FAIL,0,76.0,status=None 存在签到未领取，请先领取!
 2026-12-13,jlc,SUCCESS,2,86.0,status=1 
 2026-12-14,jlc,ALREADY,0,86.0,当前用户当天已经签到
+2026-12-14,jlc,SUCCESS,2,88.0,status=1 
