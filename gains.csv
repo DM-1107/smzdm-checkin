@@ -86,3 +86,4 @@ date,site,status,gain,balance,note
 2026-12-22,jlc,FAIL,0,100.0,status=None 存在签到未领取，请先领取!
 2026-12-22,jlc,FAIL,0,100.0,status=None 存在签到未领取，请先领取!
 2026-12-23,jlc,FAIL,0,100.0,status=None 存在签到未领取，请先领取!
+2026-12-24,jlc,SUCCESS,2,110.0,status=1 
